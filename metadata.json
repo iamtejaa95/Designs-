@@ -1,0 +1,6 @@
+{
+  "name": "Layerform — 3D Parallax Layer Studio",
+  "description": "Interactive 3D parallax viewer and layer decomposition studio separating 10 editorial compositions into background, subject, foreground, and editable live typography layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

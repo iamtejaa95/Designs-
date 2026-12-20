@@ -1,0 +1,9 @@
+# Core Gemini prompt -> composite -> native RGBA layer decomposition
+google-genai>=1.14.0
+
+# Optional local segmentation fallback (--local-segment)
+Pillow>=10.4.0
+numpy>=1.26.0
+opencv-python>=4.10.0
+rembg>=2.0.59
+pytesseract>=0.3.13
