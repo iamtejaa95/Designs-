@@ -1,7 +1,15 @@
 import catalogData from './sceneCatalog.json';
+import { assetUrl } from '../utils/assetUrl';
 import type { SceneDefinition, SceneTextCopy } from '../types';
 
-export const INITIAL_SCENES: SceneDefinition[] = catalogData as SceneDefinition[];
+export const INITIAL_SCENES: SceneDefinition[] = (catalogData as SceneDefinition[]).map((scene) => ({
+  ...scene,
+  originalSrc: assetUrl(scene.originalSrc),
+  layers: scene.layers.map((layer) => ({
+    ...layer,
+    src: layer.src ? assetUrl(layer.src) : layer.src,
+  })),
+}));
 
 export const PRIORITY_SLIDE_SCENES: SceneDefinition[] = INITIAL_SCENES.filter(
   (s) => s.isPrioritySlide

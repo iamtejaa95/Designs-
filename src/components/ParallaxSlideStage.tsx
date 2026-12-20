@@ -10,6 +10,7 @@ import {
 } from 'motion/react';
 import type { MotionValue } from 'motion/react';
 import { Layers, Monitor, Smartphone, Sparkles } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 import type { SceneDefinition, SceneLayer, SceneTextCopy, ViewportMode } from '../types';
 
 export interface LayerRevealProgress {
@@ -678,8 +679,8 @@ export default function ParallaxSlideStage({
 
   // Slide 1: Singroup — Desktop uses 16:9 native layers; Mobile uses rebuilt 9:16 portrait layers!
   const renderSingroupScene = () => {
-    const bgSrc = isMobilePreview ? '/assets/layers/singroup_bg_mobile.png' : bgLayer?.src;
-    const fgSrc = isMobilePreview ? '/assets/layers/singroup_meadow_fg_mobile.png' : fgLayer?.src;
+    const bgSrc = isMobilePreview ? assetUrl('/assets/layers/singroup_bg_mobile.png') : bgLayer?.src;
+    const fgSrc = isMobilePreview ? assetUrl('/assets/layers/singroup_meadow_fg_mobile.png') : fgLayer?.src;
     const objPos = isMobilePreview ? 'center center' : 'center 62%';
 
     return (
@@ -1020,8 +1021,8 @@ export default function ParallaxSlideStage({
 
   // Slide 3: Railroad.ai — Desktop uses 16:9 panoramic carriage; Mobile uses rebuilt 9:16 vertical window & vista
   const renderRailroadScene = () => {
-    const bgSrc = isMobilePreview ? '/assets/layers/railroad_bg_mobile.png' : bgLayer?.src;
-    const fgSrc = isMobilePreview ? '/assets/layers/railroad_window_frame_mobile.png' : fgLayer?.src;
+    const bgSrc = isMobilePreview ? assetUrl('/assets/layers/railroad_bg_mobile.png') : bgLayer?.src;
+    const fgSrc = isMobilePreview ? assetUrl('/assets/layers/railroad_window_frame_mobile.png') : fgLayer?.src;
 
     return (
       <>

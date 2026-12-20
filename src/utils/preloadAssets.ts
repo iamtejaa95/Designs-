@@ -1,10 +1,11 @@
 import { INITIAL_SCENES } from '../data/scenes';
+import { assetUrl } from './assetUrl';
 
 const MOBILE_REBUILT_URLS = [
-  '/assets/layers/singroup_bg_mobile.png',
-  '/assets/layers/singroup_meadow_fg_mobile.png',
-  '/assets/layers/railroad_bg_mobile.png',
-  '/assets/layers/railroad_window_frame_mobile.png',
+  assetUrl('/assets/layers/singroup_bg_mobile.png'),
+  assetUrl('/assets/layers/singroup_meadow_fg_mobile.png'),
+  assetUrl('/assets/layers/railroad_bg_mobile.png'),
+  assetUrl('/assets/layers/railroad_window_frame_mobile.png'),
 ];
 
 // Keep decoded Image objects alive in memory so Chromium/Safari never evicts bitmaps before paint
